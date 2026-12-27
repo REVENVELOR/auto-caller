@@ -1,0 +1,33 @@
+# Gradle and Android build output
+.gradle/
+.gradle-temp/
+.kotlin/
+**/build/
+local.properties
+
+# Android Studio
+.idea/
+*.iml
+.DS_Store
+
+# Local SDKs, JDKs, archives, and scratch copies
+.android-sdk/
+.jdk*/
+/D/
+/assets/
+/run.bat
+/jdk*.zip
+
+# APK/AAB output
+*.apk
+*.aab
+
+# Signing material
+*.jks
+*.keystore
+
+# Temporary files
+*.tmp
+*.bak
+/tmp/
+/temp/
